@@ -72,11 +72,6 @@ I'm a software engineer who likes building products end to end — from clean in
 ## GitHub Activity
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=uttam101&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=6EE7F9&icon_color=6366F1&text_color=c9d1d9" alt="Uttam's GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=uttam101&layout=compact&hide_border=true&langs_count=8&bg_color=0D1117&title_color=6EE7F9&text_color=c9d1d9" alt="Top languages" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com/?user=uttam101&hide_border=true&background=0D1117&stroke=6366F1&ring=6EE7F9&fire=6EE7F9&currStreakLabel=6EE7F9&sideLabels=c9d1d9&dates=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9" alt="GitHub streak" />
 </p>
 
