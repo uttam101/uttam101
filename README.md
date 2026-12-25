@@ -4,7 +4,7 @@
 
 <h1 align="center">Hi, I'm Uttam Kumar Nayak </h1>
 
-<h3 align="center">I'm a Software Engineer</h3>
+<h3 align="center">Senior Software Engineer | Backend &amp; Applied AI</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/uttam-kumar-nayak-b240b2235"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
