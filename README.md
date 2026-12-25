@@ -55,9 +55,3 @@ My work spans backend architecture, conversational AI, document intelligence and
 <p align="center">
   <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=uttam101&hide_border=true&bg_color=0D1117&color=6EE7F9&line=6366F1&point=FFFFFF&area=true&area_color=6366F1" alt="Contribution graph" />
 </p>
-
----
-
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:6EE7F9,100:6366F1" alt="" />
-</p>
