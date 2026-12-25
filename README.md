@@ -15,6 +15,12 @@
 
 ---
 
+## Featured projects
+
+- **[FastAPI RAG Service](https://github.com/uttam101/Fastapi-RAG-service)** — Answers questions about uploaded PDFs using Qdrant and Gemini.
+- **[Redis with Node.js](https://github.com/uttam101/Redis-node)** — Demonstrates expiring keys, profile storage and FIFO queues with Express and Redis.
+- **[TechPulse](https://github.com/uttam101/Daily-tech-news-hub)** — Combines seven news sources, removes duplicate links and keeps the feed usable when a source fails.
+
 ## About me
 
 I'm a software engineer who likes building products end to end — from clean interfaces down to the APIs, data, and infrastructure that keep them fast and reliable. Lately I'm enjoying **Gen-AI**: building AI agents and LLM-powered workflows that make software feel a little bit magical.
