@@ -23,13 +23,14 @@
 
 ## About me
 
-I'm a software engineer who likes building products end to end — from clean interfaces down to the APIs, data, and infrastructure that keep them fast and reliable. Lately I'm enjoying **Gen-AI**: building AI agents and LLM-powered workflows that make software feel a little bit magical.
+I'm a Senior Software Engineer with 3.8 years of experience building full-stack applications, backend services and AI-powered solutions.
 
-- Building with the **MERN stack** and weaving in **LLMs, AI agents & RAG**
-- Currently exploring agentic workflows, LLM orchestration, and vector search
-- Comfortable across the whole stack — UI, APIs, databases, and Docker / Kubernetes / AWS
-- Happy to talk about React, Node.js, system design, or plugging AI into real products
-- Fun fact: I think the best engineering is *boring to operate and exciting to use*
+My work spans backend architecture, conversational AI, document intelligence and cloud infrastructure.
+
+- **Backend Engineering** — REST APIs, database design, caching and asynchronous processing.
+- **Applied AI** — RAG pipelines, AI agents, LLM orchestration and voice AI.
+- **Full-Stack Development** — React, Next.js, Node.js and Python.
+- **Cloud & DevOps** — AWS, Docker, CI/CD and application deployment.
 
 ---
 
