@@ -10,7 +10,6 @@
   <a href="https://www.linkedin.com/in/uttam-kumar-nayak-b240b2235"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
   <a href="https://x.com/Uttam__Nayak"><img src="https://img.shields.io/badge/X%20(Twitter)-0D1117?style=flat-square&logo=x&logoColor=white" alt="X (Twitter)" /></a>
   <a href="mailto:uttamkumarnayak2001@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=uttam101&style=flat-square&color=6366F1&label=Profile+views" alt="Profile views" />
 </p>
 
 ---
