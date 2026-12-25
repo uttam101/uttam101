@@ -59,9 +59,5 @@ My work spans backend architecture, conversational AI, document intelligence and
 ---
 
 <p align="center">
-  <em>"I like systems that are simple to reason about, fast under load, and a little bit magical with AI."</em>
-</p>
-
-<p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:6EE7F9,100:6366F1" alt="" />
 </p>
