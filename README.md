@@ -36,43 +36,14 @@ My work spans backend architecture, conversational AI, document intelligence and
 
 ## Tech Toolbox
 
-`Languages`  
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB)
-
-`Frontend`  
-![React](https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=61DAFB)
-![Redux](https://img.shields.io/badge/Redux-0D1117?style=flat-square&logo=redux&logoColor=764ABC)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0D1117?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
-![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5&logoColor=E34F26)
-![CSS](https://img.shields.io/badge/CSS-0D1117?style=flat-square&logo=css&logoColor=663399)
-
-`Backend`  
-![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
-![Express](https://img.shields.io/badge/Express-0D1117?style=flat-square&logo=express&logoColor=FFFFFF)
-![FastAPI](https://img.shields.io/badge/FastAPI-0D1117?style=flat-square&logo=fastapi&logoColor=009688)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-0D1117?style=flat-square)
-
-`Databases & ORM`  
-![MongoDB](https://img.shields.io/badge/MongoDB-0D1117?style=flat-square&logo=mongodb&logoColor=47A248)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql&logoColor=4169E1)
-![Redis](https://img.shields.io/badge/Redis-0D1117?style=flat-square&logo=redis&logoColor=FF4438)
-![Prisma](https://img.shields.io/badge/Prisma-0D1117?style=flat-square&logo=prisma&logoColor=FFFFFF)
-
-`AI / Gen-AI`  
-![OpenAI](https://img.shields.io/badge/OpenAI-0D1117?style=flat-square)
-![LangChain](https://img.shields.io/badge/LangChain-0D1117?style=flat-square&logo=langchain&logoColor=FFFFFF)
-![LLaMA 3](https://img.shields.io/badge/LLaMA%203-0D1117?style=flat-square)
-![AI Agents](https://img.shields.io/badge/AI%20Agents-0D1117?style=flat-square)
-![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-0D1117?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-0D1117?style=flat-square)
-
-`DevOps & Cloud`  
-![AWS](https://img.shields.io/badge/AWS-0D1117?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=2496ED)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-0D1117?style=flat-square&logo=kubernetes&logoColor=326CE5)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-0D1117?style=flat-square&logo=githubactions&logoColor=2088FF)
-![Git](https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=F05032)
+| Category | Technologies |
+|---|---|
+| Languages | Python, JavaScript, TypeScript |
+| Backend | FastAPI, Node.js, Express.js |
+| AI Engineering | LangChain, LangGraph, CrewAI, RAG, OpenAI, Gemini |
+| Frontend | React, Next.js, Redux, Tailwind CSS |
+| Databases | PostgreSQL, MongoDB, Redis, Qdrant, Prisma |
+| Cloud & DevOps | AWS, Docker, GitHub Actions, Nginx |
 
 ---
 
